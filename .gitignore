@@ -1,0 +1,10 @@
+*.csv
+*.txt
+*.json
+~$*
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+*.DOCX
+*.docx
